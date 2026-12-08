@@ -9,7 +9,7 @@
 
 Post-processing, analysis and figure scripts for the paper
 S. Muralikrishnan et al., "NEOPIC: A Neural Operator Framework for Particle-based Kinetic
-Plasma Simulations" (arXiv v1).
+Plasma Simulations" ([arXiv:2610.40528](https://arxiv.org/abs/2610.40528), v1).
 
 The simulations themselves are run with the NEOPIC code,
 [NEOPIC-framework/neopic](https://github.com/NEOPIC-framework/neopic):
