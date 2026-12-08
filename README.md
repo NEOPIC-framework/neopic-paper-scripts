@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="doc/logo/neopic_logo_dark.svg">
+    <img alt="NEOPIC" src="doc/logo/neopic_logo_light.svg" width="360">
+  </picture>
+</p>
+
 # NEOPIC paper scripts
 
 Post-processing, analysis and figure scripts for the paper
@@ -5,7 +12,7 @@ S. Muralikrishnan et al., "NEOPIC: A Neural Operator Framework for Particle-base
 Plasma Simulations" (arXiv v1).
 
 The simulations themselves are run with the NEOPIC code,
-[srikrrish/operator_learning](https://github.com/srikrrish/operator_learning):
+[NEOPIC-framework/neopic](https://github.com/NEOPIC-framework/neopic):
 
 - tag `neopic-arxiv-v1`: all results; the run configurations are in `config/neopic_paper/`;
 - tag `neopic-arxiv-v1-nufft`: the computational cost measurements (NUFFT).
@@ -60,3 +67,7 @@ The SLURM scripts in `jobs/` contain placeholders for account, partition and env
 
 The raw simulation output (HDF5) and the trained models are not included because of their
 size; they are available from the corresponding author upon reasonable request.
+
+## Acknowledgement
+
+The project A Neural Operator Framework for Particle-based Kinetic Plasma Simulations - NEOPIC (INF funding code: ZT-I-PF-5-242) underlying this codebase is funded by the Initiative and Networking Fund of the Helmholtz Association in the framework of the Helmholtz AI project call.
