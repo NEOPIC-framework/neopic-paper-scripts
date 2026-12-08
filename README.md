@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="doc/logo/neopic_logo_dark.svg">
-    <img alt="NEOPIC" src="doc/logo/neopic_logo_light.svg" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NEOPIC-framework/neopic-paper-scripts/main/doc/logo/neopic_logo_dark.svg">
+    <img alt="NEOPIC" src="https://raw.githubusercontent.com/NEOPIC-framework/neopic-paper-scripts/main/doc/logo/neopic_logo_light.svg" width="360">
   </picture>
 </p>
 
